@@ -2,6 +2,8 @@
 
 A native, offline SwiftUI macOS application. No browser, server, subscription, or recurring iOS provisioning. It runs on macOS Ventura 13 or later, on Apple Silicon and Intel when built on that Mac.
 
+![Flight Prep interface preview](Source/Preview.png)
+
 ## Installation (one time)
 1. Unzip this archive.
 2. Open the extracted FlightPrep-Mac folder and double-click Install-Flight-Prep.command.
